@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFF,100:00C2FF&height=190&section=header&text=Iheb%20Alimi&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%E2%80%94%20AI%20%26%20Backend%20Systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Iheb Alimi — Software Engineer, AI & Backend Systems" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFF,100:00C2FF&height=190&section=header&text=Iheb%20Alimi&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%E2%80%94%20AI%20and%20Backend%20Systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Iheb Alimi — Software Engineer, AI & Backend Systems" />
 </p>
 
 <p align="center">
